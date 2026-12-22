@@ -1,0 +1,6 @@
+{
+  "name": "SAKA Athletics",
+  "description": "ร้านขายเสื้อผ้ากีฬาออนไลน์พร้อมระบบตะกร้าสินค้า การชำระเงิน และการเข้าสู่ระบบด้วย Google เชื่อมต่อ Firebase Firestore",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
